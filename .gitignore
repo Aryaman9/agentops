@@ -1,0 +1,34 @@
+# Maven build output (module-level target directories only)
+/target/
+/agentops-common/target/
+/agentops-orchestrator/target/
+/agentops-target-app/target/
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.log
+
+# Node (dashboard)
+agentops-dashboard/node_modules/
+agentops-dashboard/.next/
+
+# Docker
+docker-compose.override.yml
+
+# Claude Code
+.claude/
+CLAUDE.md
+AGENTS.md

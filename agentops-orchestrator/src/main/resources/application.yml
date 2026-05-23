@@ -1,0 +1,28 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: agentops-orchestrator
+
+agentops:
+  openrouter:
+    api-key: ${OPENROUTER_API_KEY:}
+    default-model: anthropic/claude-3.5-haiku
+  target-app:
+    metrics-url: http://localhost:8081/actuator/prometheus
+  prometheus:
+    url: http://localhost:9090
+  monitor:
+    interval-ms: 10000
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,prometheus,metrics
+
+logging:
+  level:
+    dev.agentops.orchestrator: INFO
+    dev.agentops.orchestrator.agent: DEBUG
